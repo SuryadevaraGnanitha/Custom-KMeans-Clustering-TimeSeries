@@ -30,15 +30,14 @@ This was the main assignment challenge, involving high-dimensional time-series d
 
 Repository Structure
 
+Src- HW3-LATEST1.ipynb  -  Jupyter Notebook containing the KMeans class,data loading, preprocessing, and execution logic.
 
-├── src/
-│   └── HW3-LATEST1.ipynb   # Jupyter Notebook containing the KMeans class,
-│                           # data loading, preprocessing, and execution logic.
-├── data
-│   ├── iris.txt            # Iris dataset (4 features)
-│   └── StarLightCurves.csv # Starlight curves dataset (1024 features)
-├── output
-│   ├── iris_clusters_final2.txt     # Final cluster assignments for Iris
-│   └── starlight_cluster_final2.txt # Final cluster assignments for Starlight
-└── HW3-report.docx         # Project Report (detailed analysis and plots)
-└── README.md
+Data: 1. iris.txt - Iris dataset (4 features)
+
+2. StarLightCurves.csv -Starlight curves dataset (1024 features)
+
+output: 1. iris_clusters_final2.txt - Final cluster assignments for Iris
+
+2. starlight_cluster_final2.txt # Final cluster assignments for Starlight
+
+HW3-report.docx  -Project Report (detailed analysis and plots)
